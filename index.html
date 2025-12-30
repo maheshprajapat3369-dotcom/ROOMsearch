@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RoomKhojo – Find Rooms Easily</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f2f4f7;
+}
+
+header{
+  background:#003580;
+  color:white;
+  padding:16px;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.main-layout{
+  display:flex;
+  gap:20px;
+  padding:20px;
+}
+
+/* FILTER PANEL */
+.filter-panel{
+  width:260px;
+  background:#fff;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.08);
+  height:fit-content;
+}
+
+.filter-panel h3{
+  margin-top:0;
+  font-size:18px;
+}
+
+.filter-panel label{
+  display:block;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+/* ROOM LIST */
+.room-list{
+  flex:1;
+}
+
+/* ROOM CARD */
+.room-card{
+  display:flex;
+  gap:15px;
+  background:#fff;
+  padding:15px;
+  border-radius:12px;
+  margin-bottom:15px;
+  box-shadow:0 0 12px rgba(0,0,0,0.08);
+}
+
+.room-card img{
+  width:180px;
+  height:130px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.room-info{
+  flex:1;
+}
+
+.room-info h3{
+  margin:0 0 5px 0;
+  color:#003580;
+}
+
+.room-info p{
+  margin:4px 0;
+  font-size:14px;
+  color:#444;
+}
+
+.price-box{
+  text-align:right;
+  min-width:120px;
+}
+
+.price{
+  font-size:22px;
+  color:#008009;
+  font-weight:bold;
+}
+
+.btn{
+  background:#0071c2;
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:6px;
+  cursor:pointer;
+  margin-top:8px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .main-layout{
+    flex-direction:column;
+  }
+
+  .filter-panel{
+    width:100%;
+  }
+
+  .room-card{
+    flex-direction:column;
+  }
+
+  .room-card img{
+    width:100%;
+    height:180px;
+  }
+
+  .price-box{
+    text-align:left;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🏠 RoomKhojo – Find Rooms in Your Area
+</header>
+
+<div class="main-layout">
+
+  <!-- FILTERS -->
+  <div class="filter-panel">
+    <h3>Filter by</h3>
+    <label><input type="checkbox"> Attached Bathroom</label>
+    <label><input type="checkbox"> Kitchen</label>
+    <label><input type="checkbox"> WiFi</label>
+    <label><input type="checkbox"> ₹0 – ₹5000</label>
+    <label><input type="checkbox"> ₹5000+</label>
+  </div>
+
+  <!-- ROOM LIST -->
+  <div class="room-list">
+
+    <!-- ROOM 1 -->
+    <div class="room-card">
+      <img src="room1.jpg">
+      <div class="room-info">
+        <h3>Room in Mukta Prasad Nagar</h3>
+        <p>Owner: Ramesh Kumar</p>
+        <p>Attached Bathroom • Kitchen • WiFi</p>
+        <p>Near Hanuman Mandir, Bikaner</p>
+      </div>
+      <div class="price-box">
+        <div class="price">₹5,000</div>
+        <p>per month</p>
+        <a href="room-details.html?id=1">
+          <button class="btn">View Details</button>
+        </a>
+      </div>
+    </div>
+
+    <!-- ROOM 2 -->
+    <div class="room-card">
+      <img src="room2.jpg">
+      <div class="room-info">
+        <h3>Room in Pawanpuri</h3>
+        <p>Owner: Suresh Sharma</p>
+        <p>Common Bathroom • 2 Beds</p>
+        <p>Near School, Bikaner</p>
+      </div>
+      <div class="price-box">
+        <div class="price">₹6,500</div>
+        <p>per month</p>
+        <a href="room-details.html?id=2">
+          <button class="btn">View Details</button>
+        </a>
+      </div>
+    </div>
+
+    <!-- ROOM 3 -->
+    <div class="room-card">
+      <img src="room3.jpg">
+      <div class="room-info">
+        <h3>Room in Karni Nagar</h3>
+        <p>Owner: Mohan Lal</p>
+        <p>Attached Bathroom • WiFi</p>
+        <p>Near Main Road, Bikaner</p>
+      </div>
+      <div class="price-box">
+        <div class="price">₹4,200</div>
+        <p>per month</p>
+        <a href="room-details.html?id=3">
+          <button class="btn">View Details</button>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
